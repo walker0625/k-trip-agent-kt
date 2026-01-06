@@ -22,7 +22,7 @@
 
 ## 🛠️ 시스템 아키텍처 (System Architecture)
 
-
+<img width="2351" height="1275" alt="image" src="https://github.com/user-attachments/assets/173c6a9d-e851-4a05-9f5c-77819c76b919" />
 
 ### 🔹 데이터 흐름 (Data Flow)
 
